@@ -1,0 +1,11 @@
+DRA. SARA - ARQUIVOS DO SITE
+
+Extrai o ZIP mantendo assets junto de index.html, styles.css e app.js.
+Abre index.html para visualizar ou publica todos os arquivos numa hospedagem estática.
+Não é necessário instalar dependências ou executar compilação.
+
+Ao mudar de domínio, atualiza canonical, og:url, og:image e share-url em index.html.
+A cópia da ligação funciona em HTTPS ou localhost.
+
+Contacto principal: +244 928 324 500, confirmado no Instagram da Sara.
+Fotografia publicada no Linktree da Sara. Fontes DM Sans e Lora com licenças incluídas.
